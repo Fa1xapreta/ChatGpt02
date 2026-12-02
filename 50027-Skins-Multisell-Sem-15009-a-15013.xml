@@ -1,0 +1,593 @@
+<?xml version='1.0' encoding='utf-8'?>
+<list>
+	<!-- 15000 - Skin Crack Shot 1 -->
+	<item id="1">
+		<ingredient id="57" count="200" />
+		<production id="15000" count="1" />
+	</item>
+	<!-- 15001 - Skin Crack Shot 2 -->
+	<item id="2">
+		<ingredient id="57" count="200" />
+		<production id="15001" count="1" />
+	</item>
+	<!-- 15002 - Skin Crack Shot 3 -->
+	<item id="3">
+		<ingredient id="57" count="200" />
+		<production id="15002" count="1" />
+	</item>
+	<!-- 15003 - Skin Crack Shot 4 -->
+	<item id="4">
+		<ingredient id="57" count="200" />
+		<production id="15003" count="1" />
+	</item>
+	<!-- 15004 - Skin Crack Shot 5 -->
+	<item id="5">
+		<ingredient id="57" count="200" />
+		<production id="15004" count="1" />
+	</item>
+	<!-- 15005 - Skin SquidGames 1 -->
+	<item id="6">
+		<ingredient id="57" count="200" />
+		<production id="15005" count="1" />
+	</item>
+	<!-- 15006 - Skin SquidGames 2 -->
+	<item id="7">
+		<ingredient id="57" count="200" />
+		<production id="15006" count="1" />
+	</item>
+	<!-- 15007 - Skin SquidGames 3 -->
+	<item id="8">
+		<ingredient id="57" count="200" />
+		<production id="15007" count="1" />
+	</item>
+	<!-- 15008 - Skin SquidGames 4 -->
+	<item id="9">
+		<ingredient id="57" count="200" />
+		<production id="15008" count="1" />
+	</item>
+	<!-- 15017 - Skin Red Pirate Suit -->
+	<item id="10">
+		<ingredient id="57" count="200" />
+		<production id="15017" count="1" />
+	</item>
+	<!-- 15018 - Skin Blue Pirate Suit -->
+	<item id="11">
+		<ingredient id="57" count="200" />
+		<production id="15018" count="1" />
+	</item>
+	<!-- 15019 - Skin Black Pirate Suit -->
+	<item id="12">
+		<ingredient id="57" count="200" />
+		<production id="15019" count="1" />
+	</item>
+	<!-- 15020 - Skin Skeleton Suit -->
+	<item id="13">
+		<ingredient id="57" count="200" />
+		<production id="15020" count="1" />
+	</item>
+	<!-- 15021 - Skin Beach Shorts -->
+	<item id="14">
+		<ingredient id="57" count="200" />
+		<production id="15021" count="1" />
+	</item>
+	<!-- 15022 - Skin Assassin White Gold -->
+	<item id="15">
+		<ingredient id="57" count="200" />
+		<production id="15022" count="1" />
+	</item>
+	<!-- 15023 - Skin Dark Assassin Suit -->
+	<item id="16">
+		<ingredient id="57" count="200" />
+		<production id="15023" count="1" />
+	</item>
+	<!-- 15024 - Skin Assassin Suit -->
+	<item id="17">
+		<ingredient id="57" count="200" />
+		<production id="15024" count="1" />
+	</item>
+	<!-- 15025 - Skin White Assassin Suit -->
+	<item id="18">
+		<ingredient id="57" count="200" />
+		<production id="15025" count="1" />
+	</item>
+	<!-- 15026 - Skin Blue Assassin Suit -->
+	<item id="19">
+		<ingredient id="57" count="200" />
+		<production id="15026" count="1" />
+	</item>
+	<!-- 31031 - Antharas Costume -->
+	<item id="20">
+		<ingredient id="57" count="200" />
+		<production id="31031" count="1" />
+	</item>
+	<!-- 31032 - Fafurion Costume -->
+	<item id="21">
+		<ingredient id="57" count="200" />
+		<production id="31032" count="1" />
+	</item>
+	<!-- 31033 - Valakas Costume -->
+	<item id="22">
+		<ingredient id="57" count="200" />
+		<production id="31033" count="1" />
+	</item>
+	<!-- 31034 - Tenebris Costume -->
+	<item id="23">
+		<ingredient id="57" count="200" />
+		<production id="31034" count="1" />
+	</item>
+	<!-- 31035 - Lindvior Costume -->
+	<item id="24">
+		<ingredient id="57" count="200" />
+		<production id="31035" count="1" />
+	</item>
+	<!-- 22075 - Demon Costume Appearance -->
+	<item id="25">
+		<ingredient id="57" count="200" />
+		<production id="22075" count="1" />
+	</item>
+	<!-- 22078 - Chaos Agent Costume Appearance -->
+	<item id="26">
+		<ingredient id="57" count="200" />
+		<production id="22078" count="1" />
+	</item>
+	<!-- 22079 - Rabbit Costume Appearance -->
+	<item id="27">
+		<ingredient id="57" count="200" />
+		<production id="22079" count="1" />
+	</item>
+	<!-- 22080 - Agent Peely Costume Appearance -->
+	<item id="28">
+		<ingredient id="57" count="200" />
+		<production id="22080" count="1" />
+	</item>
+	<!-- 22081 - Agent Peely Green Costume Appearance -->
+	<item id="29">
+		<ingredient id="57" count="200" />
+		<production id="22081" count="1" />
+	</item>
+	<!-- 22082 - Atlantis Costume Appearance -->
+	<item id="30">
+		<ingredient id="57" count="200" />
+		<production id="22082" count="1" />
+	</item>
+	<!-- 22083 - Aegis style Costume Appearance -->
+	<item id="31">
+		<ingredient id="57" count="200" />
+		<production id="22083" count="1" />
+	</item>
+	<!-- 22086 - Blue Assasin's Costume Appearance -->
+	<item id="32">
+		<ingredient id="57" count="200" />
+		<production id="22086" count="1" />
+	</item>
+	<!-- 22087 - Zarizhe Costume Appearance -->
+	<item id="33">
+		<ingredient id="57" count="200" />
+		<production id="22087" count="1" />
+	</item>
+	<!-- 22088 - Akamanah Costume Appearance -->
+	<item id="34">
+		<ingredient id="57" count="200" />
+		<production id="22088" count="1" />
+	</item>
+	<!-- 22089 - Helloween Costume Appearance -->
+	<item id="35">
+		<ingredient id="57" count="200" />
+		<production id="22089" count="1" />
+	</item>
+	<!-- 22090 - Pirate Costume Appearance -->
+	<item id="36">
+		<ingredient id="57" count="200" />
+		<production id="22090" count="1" />
+	</item>
+	<!-- 22091 - Admiral White Costume Appearance -->
+	<item id="37">
+		<ingredient id="57" count="200" />
+		<production id="22091" count="1" />
+	</item>
+	<!-- 22092 - Admiral Black Costume Appearance -->
+	<item id="38">
+		<ingredient id="57" count="200" />
+		<production id="22092" count="1" />
+	</item>
+	<!-- 22093 - Red Assasin's Costume Appearance -->
+	<item id="39">
+		<ingredient id="57" count="200" />
+		<production id="22093" count="1" />
+	</item>
+	<!-- 22094 - Red Robin Hood Costume Appearance -->
+	<item id="40">
+		<ingredient id="57" count="200" />
+		<production id="22094" count="1" />
+	</item>
+	<!-- 22095 - Green Robin Hood Costume Appearance -->
+	<item id="41">
+		<ingredient id="57" count="200" />
+		<production id="22095" count="1" />
+	</item>
+	<!-- 22096 - White Assassin Costume Appearance -->
+	<item id="42">
+		<ingredient id="57" count="200" />
+		<production id="22096" count="1" />
+	</item>
+	<!-- 22097 - Black Assassin Costume Appearance -->
+	<item id="43">
+		<ingredient id="57" count="200" />
+		<production id="22097" count="1" />
+	</item>
+	<!-- 22098 - Red Musketeer Costume Appearance -->
+	<item id="44">
+		<ingredient id="57" count="200" />
+		<production id="22098" count="1" />
+	</item>
+	<!-- 22099 - Blue Musketeer Costume Appearance -->
+	<item id="45">
+		<ingredient id="57" count="200" />
+		<production id="22099" count="1" />
+	</item>
+	<!-- 22100 - Wizard Costume Appearance -->
+	<item id="46">
+		<ingredient id="57" count="200" />
+		<production id="22100" count="1" />
+	</item>
+	<!-- 22101 - Warrior Costume Appearance -->
+	<item id="47">
+		<ingredient id="57" count="200" />
+		<production id="22101" count="1" />
+	</item>
+	<!-- 22102 - Cat Costume Appearance -->
+	<item id="48">
+		<ingredient id="57" count="200" />
+		<production id="22102" count="1" />
+	</item>
+	<!-- 22103 - Red Noblees Costume Appearance -->
+	<item id="49">
+		<ingredient id="57" count="200" />
+		<production id="22103" count="1" />
+	</item>
+	<!-- 22104 - White Noblees Costume Appearance -->
+	<item id="50">
+		<ingredient id="57" count="200" />
+		<production id="22104" count="1" />
+	</item>
+	<!-- 22105 - Valkyri Costume Appearance -->
+	<item id="51">
+		<ingredient id="57" count="200" />
+		<production id="22105" count="1" />
+	</item>
+	<!-- 22106 - Anakim Costume Appearance -->
+	<item id="52">
+		<ingredient id="57" count="200" />
+		<production id="22106" count="1" />
+	</item>
+	<!-- 22107 - Red Zaken Costume Appearance -->
+	<item id="53">
+		<ingredient id="57" count="200" />
+		<production id="22107" count="1" />
+	</item>
+	<!-- 22108 - Blue Zaken Costume Appearance -->
+	<item id="54">
+		<ingredient id="57" count="200" />
+		<production id="22108" count="1" />
+	</item>
+	<!-- 22109 - Ninja Costume Appearance -->
+	<item id="55">
+		<ingredient id="57" count="200" />
+		<production id="22109" count="1" />
+	</item>
+	<!-- 22110 - Samurai Costume Appearance -->
+	<item id="56">
+		<ingredient id="57" count="200" />
+		<production id="22110" count="1" />
+	</item>
+	<!-- 22111 - Red Wizard Costume Appearance -->
+	<item id="57">
+		<ingredient id="57" count="200" />
+		<production id="22111" count="1" />
+	</item>
+	<!-- 22112 - Vampire Costume Appearance -->
+	<item id="58">
+		<ingredient id="57" count="200" />
+		<production id="22112" count="1" />
+	</item>
+	<!-- 22113 - Madness Costume Appearance -->
+	<item id="59">
+		<ingredient id="57" count="200" />
+		<production id="22113" count="1" />
+	</item>
+	<!-- 22118 - Wolf Costume Appearance -->
+	<item id="60">
+		<ingredient id="57" count="200" />
+		<production id="22118" count="1" />
+	</item>
+	<!-- 22119 - Beleth Costume Appearance -->
+	<item id="61">
+		<ingredient id="57" count="200" />
+		<production id="22119" count="1" />
+	</item>
+	<!-- 22120 - Han Costume Appearance -->
+	<item id="62">
+		<ingredient id="57" count="200" />
+		<production id="22120" count="1" />
+	</item>
+	<!-- 22121 - Cowboy Costume Appearance -->
+	<item id="63">
+		<ingredient id="57" count="200" />
+		<production id="22121" count="1" />
+	</item>
+	<!-- 22122 - Deer Costume Appearance -->
+	<item id="64">
+		<ingredient id="57" count="200" />
+		<production id="22122" count="1" />
+	</item>
+	<!-- 22123 - Bear Costume Appearance -->
+	<item id="65">
+		<ingredient id="57" count="200" />
+		<production id="22123" count="1" />
+	</item>
+	<!-- 22124 - Cat Costume Appearance -->
+	<item id="66">
+		<ingredient id="57" count="200" />
+		<production id="22124" count="1" />
+	</item>
+	<!-- 22125 - Blue Santa Costume Appearance -->
+	<item id="67">
+		<ingredient id="57" count="200" />
+		<production id="22125" count="1" />
+	</item>
+	<!-- 22126 - Healer Costume Appearance -->
+	<item id="68">
+		<ingredient id="57" count="200" />
+		<production id="22126" count="1" />
+	</item>
+	<!-- 22129 - Leviathan Heavy Costume Appearance -->
+	<item id="69">
+		<ingredient id="57" count="200" />
+		<production id="22129" count="1" />
+	</item>
+	<!-- 22130 - Leviathan Light Costume Appearance -->
+	<item id="70">
+		<ingredient id="57" count="200" />
+		<production id="22130" count="1" />
+	</item>
+	<!-- 22131 - Leviathan Robe Costume Appearance -->
+	<item id="71">
+		<ingredient id="57" count="200" />
+		<production id="22131" count="1" />
+	</item>
+	<!-- 22132 - China Style Costume Appearance -->
+	<item id="72">
+		<ingredient id="57" count="200" />
+		<production id="22132" count="1" />
+	</item>
+	<!-- 22133 - Noble Rabbit Costume Appearance -->
+	<item id="73">
+		<ingredient id="57" count="200" />
+		<production id="22133" count="1" />
+	</item>
+	<!-- 22134 - Noble Knight Costume Appearance -->
+	<item id="74">
+		<ingredient id="57" count="200" />
+		<production id="22134" count="1" />
+	</item>
+	<!-- 22135 - Antharas Costume Appearance -->
+	<item id="75">
+		<ingredient id="57" count="200" />
+		<production id="22135" count="1" />
+	</item>
+	<!-- 22136 - Valakas Costume Appearance -->
+	<item id="76">
+		<ingredient id="57" count="200" />
+		<production id="22136" count="1" />
+	</item>
+	<!-- 22137 - Aegis Style 2 Costume Appearance -->
+	<item id="77">
+		<ingredient id="57" count="200" />
+		<production id="22137" count="1" />
+	</item>
+	<!-- 22138 - Dark Ranker Costume Appearance -->
+	<item id="78">
+		<ingredient id="57" count="200" />
+		<production id="22138" count="1" />
+	</item>
+	<!-- 22139 - Death Knight Costume Appearance -->
+	<item id="79">
+		<ingredient id="57" count="200" />
+		<production id="22139" count="1" />
+	</item>
+	<!-- 22140 - Fire Ranker Costume Appearance -->
+	<item id="80">
+		<ingredient id="57" count="200" />
+		<production id="22140" count="1" />
+	</item>
+	<!-- 22141 - Dual Tone Black Costume Appearance -->
+	<item id="81">
+		<ingredient id="57" count="200" />
+		<production id="22141" count="1" />
+	</item>
+	<!-- 22142 - Dual Tone Red Costume Appearance -->
+	<item id="82">
+		<ingredient id="57" count="200" />
+		<production id="22142" count="1" />
+	</item>
+	<!-- 22143 - Dual Tone Silver Costume Appearance -->
+	<item id="83">
+		<ingredient id="57" count="200" />
+		<production id="22143" count="1" />
+	</item>
+	<!-- 22144 - Groot Costume Appearance -->
+	<item id="84">
+		<ingredient id="57" count="200" />
+		<production id="22144" count="1" />
+	</item>
+	<!-- 22145 - Goldfish Costume Appearance -->
+	<item id="85">
+		<ingredient id="57" count="200" />
+		<production id="22145" count="1" />
+	</item>
+	<!-- 22146 - Talamus Costume Appearance -->
+	<item id="86">
+		<ingredient id="57" count="200" />
+		<production id="22146" count="1" />
+	</item>
+	<!-- 22147 - Japan Blue Costume Appearance -->
+	<item id="87">
+		<ingredient id="57" count="200" />
+		<production id="22147" count="1" />
+	</item>
+	<!-- 22148 - Japan Gold Costume Appearance -->
+	<item id="88">
+		<ingredient id="57" count="200" />
+		<production id="22148" count="1" />
+	</item>
+	<!-- 22149 - Lion Head Light Costume Appearance -->
+	<item id="89">
+		<ingredient id="57" count="200" />
+		<production id="22149" count="1" />
+	</item>
+	<!-- 22150 - Lion Head Green Robe Appearance -->
+	<item id="90">
+		<ingredient id="57" count="200" />
+		<production id="22150" count="1" />
+	</item>
+	<!-- 22151 - Black Moon Rabbit Costume Appearance -->
+	<item id="91">
+		<ingredient id="57" count="200" />
+		<production id="22151" count="1" />
+	</item>
+	<!-- 22152 - Rose Moon Rabbit Costume Appearance -->
+	<item id="92">
+		<ingredient id="57" count="200" />
+		<production id="22152" count="1" />
+	</item>
+	<!-- 22153 - Moon Rabbit Costume Appearance -->
+	<item id="93">
+		<ingredient id="57" count="200" />
+		<production id="22153" count="1" />
+	</item>
+	<!-- 22154 - Golden Roman Costume Appearance -->
+	<item id="94">
+		<ingredient id="57" count="200" />
+		<production id="22154" count="1" />
+	</item>
+	<!-- 22155 - Roman Costume Appearance -->
+	<item id="95">
+		<ingredient id="57" count="200" />
+		<production id="22155" count="1" />
+	</item>
+	<!-- 22156 - Dust Poseidon Appearance -->
+	<item id="96">
+		<ingredient id="57" count="200" />
+		<production id="22156" count="1" />
+	</item>
+	<!-- 22157 - Man Cake Appearance -->
+	<item id="97">
+		<ingredient id="57" count="200" />
+		<production id="22157" count="1" />
+	</item>
+	<!-- 22158 - Merry Marauder Appearance -->
+	<item id="98">
+		<ingredient id="57" count="200" />
+		<production id="22158" count="1" />
+	</item>
+	<!-- 22159 - Santas Clothes Appearance -->
+	<item id="99">
+		<ingredient id="57" count="200" />
+		<production id="22159" count="1" />
+	</item>
+	<!-- 22160 - Death Knight Blue Appearance -->
+	<item id="100">
+		<ingredient id="57" count="200" />
+		<production id="22160" count="1" />
+	</item>
+	<!-- 22161 - Death Knight Fire Appearance -->
+	<item id="101">
+		<ingredient id="57" count="200" />
+		<production id="22161" count="1" />
+	</item>
+	<!-- 22162 - Death Knight Purple Appearance -->
+	<item id="102">
+		<ingredient id="57" count="200" />
+		<production id="22162" count="1" />
+	</item>
+	<!-- 22163 - Adidas Black Appearance -->
+	<item id="103">
+		<ingredient id="57" count="200" />
+		<production id="22163" count="1" />
+	</item>
+	<!-- 22164 - Adidas Yellow Appearance -->
+	<item id="104">
+		<ingredient id="57" count="200" />
+		<production id="22164" count="1" />
+	</item>
+	<!-- 22165 - Adidas Red Appearance -->
+	<item id="105">
+		<ingredient id="57" count="200" />
+		<production id="22165" count="1" />
+	</item>
+	<!-- 22166 - Adidas Green Appearance -->
+	<item id="106">
+		<ingredient id="57" count="200" />
+		<production id="22166" count="1" />
+	</item>
+	<!-- 22167 - Gucci Golden Costume -->
+	<item id="107">
+		<ingredient id="57" count="200" />
+		<production id="22167" count="1" />
+	</item>
+	<!-- 22168 - Gucci Blue Costume -->
+	<item id="108">
+		<ingredient id="57" count="200" />
+		<production id="22168" count="1" />
+	</item>
+	<!-- 22169 - Gucci White Costume -->
+	<item id="109">
+		<ingredient id="57" count="200" />
+		<production id="22169" count="1" />
+	</item>
+	<!-- 22170 - Gucci Bugs Bunny Costume -->
+	<item id="110">
+		<ingredient id="57" count="200" />
+		<production id="22170" count="1" />
+	</item>
+	<!-- 22171 - Gucci Rick Sanchez Costume -->
+	<item id="111">
+		<ingredient id="57" count="200" />
+		<production id="22171" count="1" />
+	</item>
+	<!-- 22172 - Uniform Costume -->
+	<item id="112">
+		<ingredient id="57" count="200" />
+		<production id="22172" count="1" />
+	</item>
+	<!-- 22173 - Military Costume -->
+	<item id="113">
+		<ingredient id="57" count="200" />
+		<production id="22173" count="1" />
+	</item>
+	<!-- 22174 - Assassins Pink Costume -->
+	<item id="114">
+		<ingredient id="57" count="200" />
+		<production id="22174" count="1" />
+	</item>
+	<!-- 22175 - Furcoat Costume -->
+	<item id="115">
+		<ingredient id="57" count="200" />
+		<production id="22175" count="1" />
+	</item>
+	<!-- 22176 - Shark Costume -->
+	<item id="116">
+		<ingredient id="57" count="200" />
+		<production id="22176" count="1" />
+	</item>
+	<!-- 22177 - Crystal Blue Costume -->
+	<item id="117">
+		<ingredient id="57" count="200" />
+		<production id="22177" count="1" />
+	</item>
+	<!-- 22178 - Crystal Red Costume -->
+	<item id="118">
+		<ingredient id="57" count="200" />
+		<production id="22178" count="1" />
+	</item>
+</list>
